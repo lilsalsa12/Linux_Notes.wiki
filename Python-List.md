@@ -1,4 +1,3 @@
-# Introduction
 # Lists
 * List is a collection which is ordered and changeable
 * allows duplicate members
@@ -15,8 +14,10 @@ values can be any data type such as (int, float, str)
 ## Accessing List Elements 
 * a list is a sequence of elements, each of which has an integer position or index
 * to access a list element, you specify which index you want to use. That is done with the subscript operator in the same way that you access individual characters in a string
+
 <img width="380" alt="Screen Shot 2022-07-18 at 9 24 47 PM" src="https://user-images.githubusercontent.com/85648061/179664686-e823f682-6717-4f48-87ae-1dc41ff5c829.png">
 * there is a difference when creating a list/accessing a list
+
 <img width="834" alt="Screen Shot 2022-07-18 at 9 25 43 PM" src="https://user-images.githubusercontent.com/85648061/179664760-5a50efb1-0a61-4994-933a-cee2518c921f.png">
 ## Out of Range Errors
 * most common error in using lists is accessing a non-existent element
@@ -30,6 +31,7 @@ values can be any data type such as (int, float, str)
 `values[4]`
 * when the square brackets follow an "=" they create a list:
 ` values = [4]
+
 ## Loop Over the Index Values
 
 <img width="436" alt="Screen Shot 2022-07-18 at 9 43 02 PM" src="https://user-images.githubusercontent.com/85648061/179666680-2b1c464f-68b7-4081-8a56-614c5656e877.png">
